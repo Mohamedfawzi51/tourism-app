@@ -1,0 +1,389 @@
+{
+  "metadata": {
+    "title": "London Eyes - London's Official Digital Gateway",
+    "description": "Your official digital gateway to living, working, and entertainment in the heart of the British capital."
+  },
+  "nav": {
+    "brand": "London Eyes",
+    "homes": "Homes",
+    "jobs": "Jobs",
+    "activities": "Activities",
+    "news": "News",
+    "premium": "Premium",
+    "language": "Language",
+    "businessDashboard": "Business Dashboard",
+    "comingSoon": "Coming soon — stay tuned!",
+    "notifications": "No new notifications",
+    "account": "Opening profile...",
+    "jobSearchPlaceholder": "Search for your dream job...",
+    "searching": "Searching..."
+  },
+  "hero": {
+    "title": "Discover the True Spirit of London",
+    "subtitle": "Your official digital gateway to living, working, and entertainment in the heart of the British capital.",
+    "searchPlaceholder": "What are you looking for today?",
+    "allAreas": "All Areas",
+    "westminster": "Westminster",
+    "camden": "Camden",
+    "soho": "Soho",
+    "search": "Search"
+  },
+  "areas": {
+    "title": "London's Top Neighbourhoods",
+    "subtitle": "Explore the character of each area in the city",
+    "viewAll": "View All",
+    "westminster": "Westminster",
+    "westminsterDesc": "The heart of politics and rich history",
+    "camden": "Camden",
+    "soho": "Soho"
+  },
+  "properties": {
+    "title": "Featured Properties",
+    "subtitle": "Choose your next home in the capital's finest neighbourhoods",
+    "featured": "Featured",
+    "royalCanal": {
+      "title": "Royal Canal Apartment",
+      "location": "Kings Cross, Camden",
+      "price": "£2,450,000",
+      "beds": "3",
+      "baths": "2"
+    },
+    "chelseaVilla": {
+      "title": "Classic Chelsea Villa",
+      "location": "Kings Road, Chelsea",
+      "price": "£5,200,000",
+      "beds": "5",
+      "baths": "4"
+    },
+    "towerBridge": {
+      "title": "Tower Bridge Penthouse",
+      "location": "Southwark, Riverside",
+      "price": "£3,100,000",
+      "beds": "4",
+      "baths": "3"
+    }
+  },
+  "jobs": {
+    "title": "Job Opportunities in London",
+    "subtitle": "Find your next role at leading global and local companies in the capital of finance and business.",
+    "financialAnalyst": {
+      "title": "Financial Analysis Manager",
+      "company": "Barclays - City of London",
+      "type": "Full-time"
+    },
+    "seniorEngineer": {
+      "title": "Senior Software Engineer",
+      "company": "Google UK - Kings Cross",
+      "type": "Remote"
+    },
+    "architect": {
+      "title": "Architectural Designer",
+      "company": "Foster + Partners - Battersea",
+      "type": "Full-time"
+    },
+    "browseAll": "Browse All Jobs"
+  },
+  "events": {
+    "title": "What's Happening in London?",
+    "subtitle": "Your comprehensive guide to the top events, festivals, and art exhibitions this month.",
+    "chelseaFlower": {
+      "date": "15 - 20 May",
+      "title": "Chelsea Flower Show",
+      "description": "The premier annual event in horticulture and garden design."
+    },
+    "southBank": {
+      "date": "All Summer",
+      "title": "South Bank Summer Festival",
+      "description": "Live music performances and food markets along the Thames."
+    },
+    "techWeek": {
+      "date": "June 2024",
+      "title": "London Tech Week",
+      "description": "A gathering of technology leaders and innovators from around the world."
+    },
+    "touristGuide": {
+      "date": "Ongoing",
+      "title": "Premium Tourist Guide",
+      "description": "Download the official digital guide for London visitors."
+    }
+  },
+  "homesPage": {
+    "metadata": {
+      "title": "London Eyes - Luxury London Real Estate",
+      "description": "The official digital gateway to luxury real estate and living in the British capital."
+    },
+    "support": "Quick support",
+    "supportToast": "Hello! Our support team will reach out shortly.",
+    "callToast": "Connecting you with an agent...",
+    "londonEyesVerified": "London Eyes Verified",
+    "verified": "Verified",
+    "callAgent": "Call Agent",
+    "bedrooms": "{count} beds",
+    "bathrooms": "{count} baths",
+    "hero": {
+      "title": "Find Your Perfect Home in London",
+      "subtitle": "The official digital gateway to luxury real estate and living in the capital.",
+      "location": "Location",
+      "locationPlaceholder": "e.g. Kensington, Mayfair...",
+      "type": "Type",
+      "forSale": "For Sale",
+      "forRent": "For Rent",
+      "property": "Property",
+      "apartment": "Apartment",
+      "house": "House",
+      "penthouse": "Penthouse",
+      "search": "Search"
+    },
+    "listings": {
+      "title": "Featured Properties in London",
+      "resultsCount": "1,240 results found",
+      "advancedFilter": "Advanced Filter",
+      "sortBy": "Sort by: Newest",
+      "filterToast": "Opening advanced filters...",
+      "sortToast": "Updating sort order...",
+      "mayfair": {
+        "title": "Luxury Penthouse in Mayfair",
+        "description": "Stunning panoramic views of central London with world-class amenities.",
+        "price": "£4,500,000",
+        "beds": "4",
+        "baths": "3",
+        "area": "350 m²"
+      },
+      "kensington": {
+        "title": "Townhouse in Kensington",
+        "description": "A fully renovated historic home blending heritage with modern living.",
+        "price": "£2,250,000",
+        "beds": "3",
+        "baths": "2"
+      },
+      "canaryWharf": {
+        "title": "Modern Apartment in Canary Wharf",
+        "description": "Ideal for professionals — a smart flat close to all financial services.",
+        "price": "£850,000",
+        "beds": "2",
+        "baths": "2"
+      },
+      "hampstead": {
+        "title": "Modern Mansion in Hampstead",
+        "description": "Absolute privacy in one of London's finest neighbourhoods with expansive gardens.",
+        "price": "£7,900,000",
+        "beds": "6",
+        "baths": "5"
+      },
+      "marylebone": {
+        "title": "Rental Apartment in Marylebone",
+        "description": "Fully furnished flat with elegant design, steps from Regent's Park.",
+        "price": "£5,500 / month",
+        "beds": "2",
+        "baths": "2"
+      }
+    },
+    "map": {
+      "title": "Search on the Map",
+      "subtitle": "Explore available properties in your favourite neighbourhoods through our real-time interactive map.",
+      "button": "Open Interactive Map",
+      "openToast": "Opening interactive map..."
+    },
+    "footer": {
+      "about": "About Us",
+      "contact": "Contact",
+      "realEstate": "Real Estate",
+      "careers": "Careers",
+      "attractions": "Attractions",
+      "legal": "Legal",
+      "privacy": "Privacy Policy",
+      "copyright": "© 2024 London Eyes. The Official Digital Gateway to London."
+    }
+  },
+  "activitiesPage": {
+    "metadata": {
+      "title": "London Eyes | Explore London",
+      "description": "Your official digital gateway to exploring London's top landmarks and tourist activities."
+    },
+    "mapToggle": "View Map",
+    "hero": {
+      "title": "Discover the Magic of London",
+      "subtitle": "Your official digital gateway to exploring the capital's most famous landmarks and activities",
+      "searchPlaceholder": "What do you want to explore today?",
+      "search": "Search",
+      "searching": "Searching destinations..."
+    },
+    "categories": {
+      "all": "All",
+      "museums": "Museums",
+      "historic": "Historic",
+      "parks": "Parks",
+      "entertainment": "Entertainment"
+    },
+    "experiences": {
+      "title": "Top Recommended Experiences",
+      "subtitle": "Hand-picked highlights for this week",
+      "viewAll": "View All",
+      "bestSeller": "Best Seller",
+      "towerBridge": {
+        "title": "Tower Bridge Evening Tour",
+        "rating": "4.9 (2.4k reviews)"
+      },
+      "classicRoute": {
+        "title": "Classic London Route"
+      },
+      "britishMuseum": {
+        "title": "The British Museum"
+      },
+      "shardView": {
+        "title": "The Shard Panoramic View"
+      }
+    },
+    "destinations": {
+      "title": "Explore All Destinations",
+      "noResults": "No matching destinations. Try a different category or search.",
+      "priceFrom": "Prices from",
+      "viewDetails": "View Details",
+      "bookNow": "Book Now",
+      "viewDetailsToast": "Opening destination details...",
+      "bookNowToast": "Redirecting to booking...",
+      "coventGarden": {
+        "title": "Covent Garden Market",
+        "description": "Enjoy a unique shopping experience in the heart of London with live performances and fine dining.",
+        "rating": "4.8",
+        "price": "Free"
+      },
+      "londonEye": {
+        "title": "London Eye",
+        "description": "Stunning panoramic views of the city from Europe's tallest observation wheel.",
+        "rating": "4.7",
+        "price": "£32.00"
+      },
+      "hydePark": {
+        "title": "Hyde Park",
+        "description": "London's largest royal park — perfect for walks and family activities.",
+        "rating": "4.9",
+        "price": "Free"
+      }
+    },
+    "cta": {
+      "title": "Plan Your Trip with London Eyes",
+      "subtitle": "Get exclusive offers, discounted tickets, and a personalised travel guide. Join thousands of visitors who trust us.",
+      "plan": "Start Planning Now",
+      "app": "Download the App",
+      "planToast": "Opening trip planner...",
+      "appToast": "Redirecting to app store..."
+    },
+    "mapModal": {
+      "title": "Tourist Attractions Map",
+      "comingTitle": "Interactive Map Coming Soon",
+      "comingDesc": "Loading location data for the city of London..."
+    },
+    "footer": {
+      "about": "About Us",
+      "contact": "Contact",
+      "realEstate": "Real Estate",
+      "careers": "Careers",
+      "attractions": "Attractions",
+      "legal": "Legal",
+      "privacy": "Privacy Policy",
+      "copyright": "© 2024 London Eyes. The Official Digital Gateway to London."
+    }
+  },
+  "jobsPage": {
+    "metadata": {
+      "title": "London Eyes | Jobs in London",
+      "description": "From IT to healthcare, we connect you with the best opportunities in the British capital."
+    },
+    "hero": {
+      "title": "Explore Your Career Future in London",
+      "subtitle": "From IT to healthcare, we connect you with the best opportunities in the British capital."
+    },
+    "industries": {
+      "it": "Information Technology",
+      "healthcare": "Healthcare",
+      "finance": "Finance",
+      "more": "More"
+    },
+    "listings": {
+      "title": "Latest Job Openings",
+      "sortBy": "Sort by: Newest",
+      "sortToast": "Updating sort order...",
+      "loadMore": "Load More Jobs",
+      "loadMoreToast": "Loading more jobs..."
+    },
+    "jobs": {
+      "quickApply": "Quick Apply",
+      "details": "Details",
+      "applyToast": "Application sent for {title}!",
+      "detailsToast": "Opening job details...",
+      "softwareEngineer": {
+        "title": "Senior Software Engineer (Full-Stack)",
+        "company": "Next-Tech Ltd • London, Canary Wharf",
+        "type": "Full-time",
+        "salary": "£75,000 - £95,000 per year",
+        "posted": "2 days ago"
+      },
+      "nurse": {
+        "title": "Specialist Nurse - A&E",
+        "company": "Royal London Hospital • Whitechapel",
+        "type": "Shift-based",
+        "salary": "£38,000 - £45,000 per year",
+        "posted": "5 hours ago"
+      },
+      "financialAnalyst": {
+        "title": "Senior Financial Analyst",
+        "company": "Global Capital Bank • City of London",
+        "type": "Full-time",
+        "salary": "£85,000 + bonus",
+        "posted": "1 day ago"
+      }
+    },
+    "sidebar": {
+      "featuredEmployer": "Featured Employer",
+      "employerName": "Streamline Analytics",
+      "employerDesc": "Leading big data analytics and artificial intelligence",
+      "jobs": "Jobs",
+      "rating": "Rating",
+      "viewCompany": "View Company Page",
+      "companyToast": "Opening company page...",
+      "adviceTitle": "Career Advice",
+      "cvTitle": "How to Write a London CV",
+      "cvDesc": "Learn British CV standards that catch recruiters' attention.",
+      "cvToast": "Opening article...",
+      "interviewTitle": "Mastering Job Interviews",
+      "interviewDesc": "Top 5 interview questions and how to answer them professionally.",
+      "interviewToast": "Opening article...",
+      "salaryTitle": "London Salary Guide 2024",
+      "salaryDesc": "See average salaries by role and experience in the current job market.",
+      "salaryToast": "Opening guide...",
+      "allArticles": "Explore all articles →",
+      "articlesToast": "Opening article library...",
+      "newsletterTitle": "Subscribe to Job Alerts",
+      "newsletterDesc": "Be the first to know when new roles matching your skills are posted.",
+      "emailPlaceholder": "Your email",
+      "subscribe": "Subscribe Now",
+      "subscribeToast": "Subscribed successfully! Check your inbox."
+    },
+    "footer": {
+      "about": "About Us",
+      "contact": "Contact",
+      "realEstate": "Real Estate",
+      "careers": "Careers",
+      "attractions": "Attractions",
+      "legal": "Legal",
+      "privacy": "Privacy Policy",
+      "copyright": "© 2024 London Eyes. The Official Digital Gateway to London."
+    }
+  },
+  "footer": {
+    "tagline": "Your trusted gateway to exploring and living in London at its best.",
+    "services": "Services",
+    "realEstate": "Real Estate",
+    "jobs": "Jobs",
+    "activities": "Activities",
+    "company": "Company",
+    "about": "About Us",
+    "contact": "Contact Us",
+    "careers": "Careers",
+    "legal": "Legal",
+    "terms": "Terms & Conditions",
+    "privacy": "Privacy Policy",
+    "copyright": "© 2024 London Eyes. London's Official Digital Gateway."
+  }
+}
